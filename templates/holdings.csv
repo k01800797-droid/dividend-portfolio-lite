@@ -1,0 +1,5 @@
+Ticker,Company,Market,Currency,Shares,Avg Cost,Current Price,Annual Dividend / Share,Sector
+SCHD,Schwab US Dividend Equity ETF,US,USD,40,78.50,83.20,3.08,ETF
+JNJ,Johnson & Johnson,US,USD,12,152.00,158.40,4.96,Healthcare
+KO,The Coca-Cola Company,US,USD,25,61.00,64.10,2.04,Consumer Staples
+O,Realty Income Corporation,US,USD,20,55.20,57.80,3.24,REIT

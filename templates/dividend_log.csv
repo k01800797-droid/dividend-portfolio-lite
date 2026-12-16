@@ -1,0 +1,5 @@
+Date,Ticker,Currency,Gross Amount,Withholding %,Net Amount,Notes
+2026-01-15,SCHD,USD,123.20,0.15,104.72,Quarterly
+2026-03-10,JNJ,USD,59.52,0.15,50.59,Quarterly
+2026-04-01,KO,USD,25.50,0.15,21.68,Quarterly
+2026-04-15,O,USD,12.96,0.15,11.02,Monthly
